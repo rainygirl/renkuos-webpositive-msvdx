@@ -56,8 +56,6 @@ removing this repository (`pkgman drop-repo`).
 - Add-on: `cd media-msvdx && make` on the Haiku machine (needs
   `haiku_x86_devel` and `ffmpeg6_x86_devel`).
 
-Development notes, root causes and measurements: [`AGENTS.md`](AGENTS.md).
-
 ## Licence
 
 MIT for the new code; the WebKit patch, the Chromium and psb_video sources and

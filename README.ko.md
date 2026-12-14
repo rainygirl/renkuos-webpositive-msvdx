@@ -57,8 +57,6 @@ WebPositive 환경변수 `MSVDX_MEDIA=0`은 소프트웨어 디코딩을 강제�
 - 애드온: Haiku 기기에서 `cd media-msvdx && make` (`haiku_x86_devel`,
   `ffmpeg6_x86_devel` 필요).
 
-개발 노트, 원인 분석, 측정값은 [`AGENTS.md`](AGENTS.md)에 있습니다.
-
 ## 라이선스
 
 새 코드는 MIT. WebKit 패치, Chromium/psb_video 소스, Intel 펌웨어는 각자의
